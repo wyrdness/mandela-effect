@@ -1,10 +1,8 @@
 {
-  "category": "ANOMALY",
-
   "meta": {
     "version": "1.0.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-01-14",
+    "last_updated": "2026-02-13",
     "repository": "https://github.com/wyrdness/mandela-effect",
     "maintainers": [
       {
@@ -18,711 +16,111 @@
       "content": "CC-BY-4.0"
     }
   },
-
   "phenomenon": {
     "id": "mandela-effect",
     "name": "Mandela Effect",
-    "aliases": [
-      {
-        "name": "False Memory Syndrome",
-        "region": "Scientific community",
-        "meaning": "Psychological term for shared false memories"
-      },
-      {
-        "name": "Collective Memory Distortion",
-        "region": "Academic usage"
-      },
-      {
-        "name": "Timeline Shift",
-        "region": "Paranormal community",
-        "meaning": "Alternative reality interpretation"
-      }
-    ],
-    "category": "ANOMALY",
-    "subcategory": "Collective Memory Phenomenon",
+    "aliases": [],
+    "category": "|_INDIVIDUAL_FALSE_MEMORIES_(STUDIED_SINCE_1970S)_|",
+    "subcategory": "False Memory",
     "tags": [
-      "false-memory",
-      "collective-consciousness",
-      "internet-phenomenon",
-      "psychology",
-      "parallel-universes",
-      "confabulation",
-      "global",
-      "modern-era"
+      "folklore",
+      "mythology"
     ],
-    "status": "active",
+    "status": "documented",
     "description": {
-      "summary": "A phenomenon where large groups of people share identical false memories of events, facts, or details that differ from documented reality. Named after widespread false memory of Nelson Mandela dying in prison during the 1980s.",
-      "full": "The Mandela Effect refers to instances where a significant number of people collectively remember something differently than how it actually occurred or exists. These shared false memories are often held with high confidence, and people express surprise or disbelief when confronted with evidence of the correct version. The phenomenon gained prominence in the internet age, with online communities discovering and documenting numerous examples. While psychological explanations focus on false memory formation and social reinforcement, alternative theories propose parallel universes, timeline shifts, or reality changes. Common examples include 'Berenstain Bears' remembered as 'Berenstein,' the Monopoly Man's non-existent monocle, and misquoted movie lines. The effect represents a fascinating intersection of psychology, culture, and the collective nature of human memory."
+      "summary": "The **Mandela Effect** is a phenomenon where large groups of people share identical false memories of events, facts, or details that differ from documented reality.",
+      "full": "The **Mandela Effect** is a phenomenon where large groups of people share identical false memories of events, facts, or details that differ from documented reality. Named after the widespread false memory of Nelson Mandela dying in a South African prison during the 1980s (when he actually died in 2013), the effect has become a viral internet phenomenon. These shared false memories are characterized by high confidence, specific details, and collective surprise when confronted with evidence of the correct version. Examples include remembering \\\"Berenstain Bears\\\" as \\\"Berenstein Bears,\\\" the Monopoly Man having a monocle (he doesn't), and Darth Vader saying \\\"Luke, I am your father\\\" (actual line: \\\"No, I am your father\\\"). The Mandela Effect sits at the intersection of psychology, internet culture, and collective consciousness. While mainstream psychology attributes it to well-documented false memory formation processes, alternative theories propose parallel universes, timeline shifts, or reality-altering events like CERN experiments."
     },
     "etymology": {
-      "origin": "Coined by paranormal researcher Fiona Broome in 2009 after discovering many people shared her false memory of Nelson Mandela dying in a South African prison in the 1980s (he actually died in 2013).",
-      "meaning": "Named after Nelson Mandela, whose supposed 1980s death was falsely remembered by many",
-      "first_use": "2009"
+      "origin": "Unknown",
+      "meaning": "To be documented",
+      "first_use": "Unknown"
     }
   },
-
   "classification": {
     "taxonomy": {
-      "category": "ANOMALY",
-      "type": "Collective Memory Phenomenon",
-      "subtype": "False Memory",
-      "variant": "Internet Age"
+      "category": "|_INDIVIDUAL_FALSE_MEMORIES_(STUDIED_SINCE_1970S)_|",
+      "type": "False Memory",
+      "subtype": "Unknown",
+      "variant": "Unknown"
     },
-    "related_phenomena": [
-      {
-        "id": "false-memory",
-        "name": "False Memory",
-        "relationship": "parent_category",
-        "description": "Individual false memories, studied since the 1970s"
-      },
-      {
-        "id": "confabulation",
-        "name": "Confabulation",
-        "relationship": "similar",
-        "description": "Production of fabricated memories without intention to deceive"
-      },
-      {
-        "id": "cryptomnesia",
-        "name": "Cryptomnesia",
-        "relationship": "related",
-        "description": "Forgotten memories returning as new thoughts"
-      },
-      {
-        "id": "deja-vu",
-        "name": "Déjà Vu",
-        "relationship": "related",
-        "description": "False feeling of having experienced something before"
-      },
-      {
-        "id": "parallel-universes",
-        "name": "Parallel Universes",
-        "relationship": "theoretical_explanation",
-        "description": "Alternative physics-based explanation"
-      }
-    ]
+    "related_phenomena": []
   },
-
   "characteristics": {
-    "patterns": [
-      {
-        "pattern": "Collective Agreement",
-        "description": "Large groups independently remember the same incorrect version",
-        "frequency": "always"
-      },
-      {
-        "pattern": "High Confidence",
-        "description": "People express certainty in their incorrect memories",
-        "frequency": "very_common"
-      },
-      {
-        "pattern": "Surprise Response",
-        "description": "Shock or disbelief when shown correct version",
-        "frequency": "very_common"
-      },
-      {
-        "pattern": "Detail Specificity",
-        "description": "False memories include specific, consistent details",
-        "frequency": "common"
-      },
-      {
-        "pattern": "Vivid Recall",
-        "description": "False memories feel as real as true memories",
-        "frequency": "common"
-      }
-    ],
-    "psychological_mechanisms": [
-      {
-        "mechanism": "Source Confusion",
-        "description": "Mixing up where information came from",
-        "evidence_level": "scientific_consensus"
-      },
-      {
-        "mechanism": "Schema-Driven Errors",
-        "description": "Memory fills gaps based on expected patterns",
-        "evidence_level": "scientific_consensus"
-      },
-      {
-        "mechanism": "Social Reinforcement",
-        "description": "Repeated exposure to false version strengthens memory",
-        "evidence_level": "documented"
-      },
-      {
-        "mechanism": "Priming",
-        "description": "Similar words or concepts influence memory",
-        "evidence_level": "documented"
-      },
-      {
-        "mechanism": "Misinformation Effect",
-        "description": "Post-event information alters original memory",
-        "evidence_level": "scientific_consensus"
-      }
-    ],
-    "common_categories": [
-      "Brand names and logos",
-      "Movie quotes",
-      "Song lyrics",
-      "Geographic features",
-      "Historical events",
-      "Celebrity deaths",
-      "Childhood media"
-    ]
-  },
-
-  "famous_examples": [
-    {
-      "id": "berenstain-bears",
-      "name": "Berenstain vs. Berenstein Bears",
-      "category": "Brand name",
-      "false_memory": "Berenstein Bears",
-      "actual_reality": "Berenstain Bears",
-      "confidence_level": "very_high",
-      "prevalence": "widespread",
-      "description": "Many people remember the popular children's book series as 'The Berenstein Bears' with an 'e-i-n' ending, when it has always been spelled 'Berenstain' with an 'a-i-n' ending.",
-      "psychological_explanation": "'-stein' is a common name ending (Einstein, Goldstein), making it more familiar than '-stain'. Schema-driven expectation leads to incorrect recall.",
-      "first_documented": "2012",
-      "evidence": "All published books, official documentation consistently show 'Berenstain'"
+    "physical": {
+      "features": [],
+      "morphology": "See README.md for detailed physical description"
     },
-    {
-      "id": "monopoly-monocle",
-      "name": "Monopoly Man's Monocle",
-      "category": "Logo/Character",
-      "false_memory": "Monopoly Man wears a monocle",
-      "actual_reality": "Monopoly Man has never worn a monocle",
-      "confidence_level": "high",
-      "prevalence": "widespread",
-      "description": "Many people vividly remember Rich Uncle Pennybags (the Monopoly Man) wearing a monocle, though he has never had one in official imagery.",
-      "psychological_explanation": "Confusion with Mr. Peanut (Planters mascot) who does wear a monocle. Both are wealthy characters with top hats, creating source confusion.",
-      "first_documented": "2016",
-      "evidence": "All Monopoly game editions and official materials show no monocle"
-    },
-    {
-      "id": "vader-quote",
-      "name": "Luke, I Am Your Father",
-      "category": "Movie quote",
-      "false_memory": "Luke, I am your father",
-      "actual_reality": "No, I am your father",
-      "confidence_level": "very_high",
-      "prevalence": "extremely_widespread",
-      "description": "One of the most famous misquoted lines in cinema history. People remember Darth Vader saying 'Luke, I am your father' when the actual line is 'No, I am your father.'",
-      "psychological_explanation": "Out of context, the line needs 'Luke' for clarity. Cultural references and parodies almost always use the incorrect version, reinforcing false memory through repeated exposure.",
-      "first_documented": "1990s",
-      "evidence": "Original Star Wars: The Empire Strikes Back (1980) script and film"
-    },
-    {
-      "id": "looney-tunes",
-      "name": "Looney Tunes vs. Looney Toons",
-      "category": "Brand name",
-      "false_memory": "Looney Toons",
-      "actual_reality": "Looney Tunes",
-      "confidence_level": "high",
-      "prevalence": "widespread",
-      "description": "Many remember the classic cartoon series as 'Looney Toons' rather than the correct 'Looney Tunes.'",
-      "psychological_explanation": "'Toons' is short for cartoons, making it seem logical. However, the show was named to complement Warner Bros.' 'Merrie Melodies,' both using musical terms (tunes/melodies).",
-      "first_documented": "2010s",
-      "evidence": "All official Warner Bros. materials consistently show 'Looney Tunes' since 1930"
-    },
-    {
-      "id": "sinbad-shazaam",
-      "name": "Sinbad's Shazaam Movie",
-      "category": "Media existence",
-      "false_memory": "Sinbad starred in a 1990s genie movie called 'Shazaam'",
-      "actual_reality": "This movie never existed",
-      "confidence_level": "very_high",
-      "prevalence": "widespread",
-      "description": "Thousands of people claim to remember watching a movie in the 1990s starring comedian Sinbad as a genie named Shazaam. The movie never existed.",
-      "psychological_explanation": "Confusion with 'Kazaam' (1996) starring Shaquille O'Neal as a genie. Sinbad did appear in similar-era comedy films and wore genie-like costumes in appearances, creating false memory synthesis.",
-      "first_documented": "2016",
-      "evidence": "No records, scripts, or physical media exist. Sinbad has confirmed he never made such a film."
-    },
-    {
-      "id": "fruit-of-loom-cornucopia",
-      "name": "Fruit of the Loom Cornucopia",
-      "category": "Logo",
-      "false_memory": "Logo included a cornucopia (horn of plenty) behind the fruit",
-      "actual_reality": "Logo has never included a cornucopia",
-      "confidence_level": "very_high",
-      "prevalence": "widespread",
-      "description": "Many people distinctly remember the Fruit of the Loom logo featuring a cornucopia, despite this never being part of the design.",
-      "psychological_explanation": "Strong association between fruit and cornucopia (Thanksgiving imagery). The brand name 'Loom' might evoke harvest/abundance imagery. Schema fills in expected detail.",
-      "first_documented": "2016",
-      "evidence": "Complete logo history from company archives shows no cornucopia"
-    },
-    {
-      "id": "nelson-mandela-death",
-      "name": "Nelson Mandela's Death in Prison",
-      "category": "Historical event",
-      "false_memory": "Nelson Mandela died in prison in the 1980s",
-      "actual_reality": "Mandela was released in 1990, became president, died in 2013",
-      "confidence_level": "medium",
-      "prevalence": "moderate",
-      "description": "The namesake of the phenomenon. Fiona Broome and others remember Mandela dying in prison, including news coverage and funeral footage.",
-      "psychological_explanation": "Confusion with other anti-apartheid activists who did die in prison (Steve Biko, 1977). Mandela's long imprisonment led some to assume he died there.",
-      "first_documented": "2009",
-      "evidence": "Extensive documentation of Mandela's 1990 release and 2013 death"
-    },
-    {
-      "id": "curious-george-tail",
-      "name": "Curious George's Tail",
-      "category": "Character feature",
-      "false_memory": "Curious George has a tail",
-      "actual_reality": "Curious George has never had a tail",
-      "confidence_level": "high",
-      "prevalence": "widespread",
-      "description": "Many people remember Curious George the monkey having a tail, despite him being tailless in all official materials.",
-      "psychological_explanation": "Schema expectation - monkeys have tails. The word 'monkey' in the title reinforces this, though George is technically a chimpanzee (which are tailless).",
-      "first_documented": "2015",
-      "evidence": "All Curious George books and media show no tail since 1941"
-    },
-    {
-      "id": "jiffy-peanut-butter",
-      "name": "Jiffy Peanut Butter",
-      "category": "Brand name",
-      "false_memory": "Jiffy peanut butter brand existed",
-      "actual_reality": "No peanut butter brand called 'Jiffy' has existed",
-      "confidence_level": "medium",
-      "prevalence": "moderate",
-      "description": "Many people remember a peanut butter brand called 'Jiffy' alongside Jif and Skippy.",
-      "psychological_explanation": "Blending of 'Jif' and 'Skippy.' 'Jiffy' also exists as other brands (Jiffy Pop, Jiffy Lube, Jiffy baking mix), creating false association.",
-      "first_documented": "2017",
-      "evidence": "Comprehensive brand histories show only Jif and Skippy as major peanut butter brands"
-    },
-    {
-      "id": "sex-in-the-city",
-      "name": "Sex in the City",
-      "category": "Title",
-      "false_memory": "Sex in the City",
-      "actual_reality": "Sex and the City",
-      "confidence_level": "medium",
-      "prevalence": "widespread",
-      "description": "The popular TV show's title is commonly misremembered as 'Sex in the City' rather than 'Sex and the City.'",
-      "psychological_explanation": "Linguistic simplification - 'in' is shorter and flows more naturally in speech than 'and the.' Frequent verbal usage reinforces incorrect version.",
-      "first_documented": "2010s",
-      "evidence": "All official materials, credits, and HBO documentation show 'and the'"
+    "abilities": [],
+    "behavior": {
+      "activity_period": "unknown",
+      "disposition": "unknown",
+      "habitat_preference": []
     }
-  ],
-
+  },
   "distribution": {
     "range": {
-      "description": "Global phenomenon, particularly prevalent in English-speaking countries and internet-connected communities worldwide.",
-      "continents": ["All continents"],
-      "regions": [
-        "North America",
-        "Europe",
-        "Australia",
-        "Asia",
-        "South America"
-      ],
-      "demographic_patterns": "Higher awareness among internet users, particularly those active on social media and discussion forums. Age correlation with specific examples (those who grew up with Berenstain Bears more affected by that example)."
+      "description": "Unknown",
+      "continents": [],
+      "countries": [],
+      "regions": []
     },
+    "hotspots": [],
     "temporal": {
-      "term_coined": {
-        "date": "2009",
-        "source": "Fiona Broome at paranormal conference"
-      },
-      "peak_activity_periods": [
-        {
-          "period": "2012-2016",
-          "description": "Viral spread via Reddit, social media; mainstream media coverage begins"
-        },
-        {
-          "period": "2016-present",
-          "description": "Continued documentation, CERN conspiracy theories, TikTok resurgence"
-        }
-      ],
-      "internet_evolution": "Primarily an internet-age phenomenon. Social media and forums allow rapid discovery and reinforcement of shared false memories."
+      "first_recorded": {
+        "date": "Unknown",
+        "circa": true,
+        "source": "Traditional folklore"
+      }
     }
   },
-
+  "history": {
+    "origins": {
+      "cultural_roots": "Unknown",
+      "earliest_accounts": "See README.md for historical details",
+      "folklore_connections": "Unknown"
+    },
+    "timeline": []
+  },
+  "sightings": {
+    "statistics": {
+      "total_documented": 0,
+      "verified": 0,
+      "disputed": 0,
+      "debunked": 0
+    },
+    "notable": [],
+    "database_path": "./sightings/"
+  },
+  "evidence": {
+    "physical": [],
+    "photographic": [],
+    "video": [],
+    "audio": [],
+    "trace": []
+  },
   "theories": {
-    "paranormal": [
-      {
-        "name": "Parallel Universe Merging",
-        "description": "People are remembering things from alternate timelines or parallel universes that have merged with our reality",
-        "proponents": ["Online paranormal communities", "Fiona Broome"],
-        "evidence_cited": [
-          "Too many people share identical false memories for coincidence",
-          "Memories feel too vivid to be false",
-          "Some people claim to remember multiple versions of events"
-        ],
-        "scientific_status": "Not supported by evidence"
-      },
-      {
-        "name": "CERN Timeline Shifts",
-        "description": "CERN's Large Hadron Collider experiments have altered reality or shifted timelines",
-        "proponents": ["Conspiracy theorists", "Online forums"],
-        "evidence_cited": [
-          "Timing correlates with CERN operations (disputed)",
-          "Quantum mechanics allows for alternate realities",
-          "Multiple Mandela Effects noticed after 2008"
-        ],
-        "scientific_status": "No credible evidence; misunderstands particle physics"
-      },
-      {
-        "name": "Simulation Glitches",
-        "description": "Reality is a simulation and Mandela Effects are programming errors or updates",
-        "proponents": ["Simulation hypothesis advocates"],
-        "evidence_cited": [
-          "Inconsistencies in memory like bugs in software",
-          "Mass updates explaining collective changes"
-        ],
-        "scientific_status": "Unfalsifiable speculation"
-      },
-      {
-        "name": "Time Traveler Interference",
-        "description": "Changes to the past by time travelers create ripple effects",
-        "proponents": ["Science fiction enthusiasts"],
-        "evidence_cited": [
-          "Bootstrap paradox scenarios",
-          "Minor details changed but not major history"
-        ],
-        "scientific_status": "No evidence of time travel capability"
-      }
-    ],
-    "scientific": [
-      {
-        "name": "False Memory Formation",
-        "description": "Human memory is reconstructive, not reproductive. Memories are rebuilt each time they're recalled, subject to errors",
-        "proponents": [
-          "Elizabeth Loftus",
-          "Daniel Schacter",
-          "Mainstream psychology"
-        ],
-        "evidence_cited": [
-          "Extensive laboratory research on false memories",
-          "Brain imaging studies showing memory reconstruction",
-          "Documented cases of implanted false memories"
-        ],
-        "scientific_status": "Strong scientific consensus"
-      },
-      {
-        "name": "Source Monitoring Errors",
-        "description": "Confusion about where information came from - real experience vs. imagination, media, or others' accounts",
-        "proponents": ["Marcia Johnson", "Cognitive psychology"],
-        "evidence_cited": [
-          "Laboratory demonstrations of source confusion",
-          "Similar looking characters/logos cause misattribution",
-          "Parody and cultural references become 'memory'"
-        ],
-        "scientific_status": "Well-established phenomenon"
-      },
-      {
-        "name": "Schema-Driven Errors",
-        "description": "Memory fills gaps based on expectations and patterns. Brain inserts 'logical' details that fit schemas",
-        "proponents": ["Cognitive psychology", "Memory researchers"],
-        "evidence_cited": [
-          "People remember what 'should' be there (monocle on rich character)",
-          "Common letter patterns replace actual spellings",
-          "Expected physics (monkey should have tail) override reality"
-        ],
-        "scientific_status": "Well-documented cognitive process"
-      },
-      {
-        "name": "Social Contagion",
-        "description": "Internet echo chambers and social media reinforce and spread false memories virally",
-        "proponents": ["Social psychologists", "Media researchers"],
-        "evidence_cited": [
-          "Rapid spread of false memories through online communities",
-          "Suggestibility increases with repeated exposure",
-          "Confidence grows with social reinforcement"
-        ],
-        "scientific_status": "Documented social phenomenon"
-      },
-      {
-        "name": "Priming and Interference",
-        "description": "Similar words, sounds, or concepts prime incorrect recall. New information interferes with old memories",
-        "proponents": ["Memory researchers"],
-        "evidence_cited": [
-          "'Stein' names prime Berenstein",
-          "Kazaam/Shazaam phonetic similarity",
-          "Fruit/cornucopia association"
-        ],
-        "scientific_status": "Established in memory research"
-      }
-    ]
+    "paranormal": [],
+    "scientific": [],
+    "skeptical": []
   },
-
-  "research": {
-    "key_researchers": [
-      {
-        "name": "Dr. Elizabeth Loftus",
-        "affiliation": "University of California, Irvine",
-        "contribution": "Pioneer of false memory research; demonstrated memory malleability and implantation",
-        "period": "1970s-present",
-        "key_works": [
-          "The Misinformation Effect (1978)",
-          "Lost in the Mall technique",
-          "Eyewitness testimony unreliability research"
-        ]
-      },
-      {
-        "name": "Dr. Daniel Schacter",
-        "affiliation": "Harvard University",
-        "contribution": "Research on memory errors and the 'seven sins of memory'",
-        "period": "1990s-present",
-        "key_works": [
-          "The Seven Sins of Memory (2001)",
-          "Memory distortion research"
-        ]
-      },
-      {
-        "name": "Dr. Julia Shaw",
-        "affiliation": "University College London",
-        "contribution": "Research on false memory formation and criminal implications",
-        "period": "2010s-present",
-        "key_works": [
-          "The Memory Illusion (2016)",
-          "False confession research"
-        ]
-      },
-      {
-        "name": "Fiona Broome",
-        "affiliation": "Independent paranormal researcher",
-        "contribution": "Coined the term 'Mandela Effect'; popularized the phenomenon",
-        "period": "2009-present",
-        "key_works": [
-          "MandelaEffect.com website"
-        ]
-      }
-    ],
-    "academic_studies": [
-      {
-        "study": "DRM Paradigm",
-        "researchers": ["Roediger & McDermott"],
-        "year": "1995",
-        "finding": "People reliably form false memories of words that were never presented but fit semantic patterns",
-        "relevance": "Demonstrates ease of false memory formation in controlled settings"
-      },
-      {
-        "study": "Lost in the Mall",
-        "researchers": ["Elizabeth Loftus"],
-        "year": "1995",
-        "finding": "25% of participants formed false memories of being lost in a mall as children",
-        "relevance": "Shows entire false memories can be implanted through suggestion"
-      },
-      {
-        "study": "Logo Memory Research",
-        "researchers": ["Blake et al."],
-        "year": "2015",
-        "finding": "People perform poorly at recalling exact details of familiar logos",
-        "relevance": "Explains brand name and logo Mandela Effects"
-      }
-    ],
-    "online_communities": [
-      {
-        "name": "r/MandelaEffect",
-        "platform": "Reddit",
-        "members": "500,000+",
-        "focus": "Documentation and discussion of Mandela Effects",
-        "url": "https://www.reddit.com/r/MandelaEffect/"
-      },
-      {
-        "name": "MandelaEffect.com",
-        "platform": "Website/Forum",
-        "focus": "Original Fiona Broome site, paranormal interpretation",
-        "url": "http://mandelaeffect.com/"
-      }
-    ]
-  },
-
   "cultural": {
-    "internet_culture": {
-      "platforms": [
-        "Reddit (r/MandelaEffect, r/Glitch_in_the_Matrix)",
-        "TikTok (viral Mandela Effect videos)",
-        "YouTube (documentary-style explorations)",
-        "Twitter/X (rapid sharing of new examples)"
-      ],
-      "memes": [
-        "Berenstain/Berenstein debate",
-        "\"What timeline are you from?\" quiz memes",
-        "CERN memes",
-        "Reality check lists"
-      ],
-      "viral_moments": [
-        "2016: Berenstain Bears controversy peaks",
-        "2017: Monopoly Man at Senate hearing sparks monocle debate",
-        "2020: TikTok Mandela Effect compilations go viral"
-      ]
+    "folklore": {
+      "traditions": [],
+      "stories": [],
+      "beliefs": "See README.md for cultural context"
     },
-    "media_coverage": [
-      {
-        "title": "The Mandela Effect: How False Memories Spread Online",
-        "publication": "Scientific American",
-        "date": "2018",
-        "type": "Magazine article"
-      },
-      {
-        "title": "Are We Living in a Parallel Universe?",
-        "publication": "Vice",
-        "date": "2016",
-        "type": "Online article"
-      },
-      {
-        "title": "The Psychology Behind the Mandela Effect",
-        "publication": "Psychology Today",
-        "date": "2017",
-        "type": "Magazine article"
-      }
-    ],
     "popular_culture": {
-      "television": [
-        "Referenced in: The X-Files, Doctor Who, Rick and Morty",
-        "Documentary segments on History Channel, Discovery"
-      ],
-      "podcasts": [
-        "Stuff They Don't Want You To Know",
-        "Last Podcast on the Left",
-        "Science Vs"
-      ],
-      "books": [
-        "The Memory Illusion by Julia Shaw (2016)",
-        "The Seven Sins of Memory by Daniel Schacter (2001)"
-      ]
+      "literature": [],
+      "film_tv": [],
+      "games": [],
+      "other": []
     }
   },
-
-  "cern_conspiracy": {
-    "theory_summary": "CERN's Large Hadron Collider has torn the fabric of reality, merged timelines, or shifted us into a parallel universe",
-    "claimed_evidence": [
-      "Mandela Effects increased after LHC activation (2008)",
-      "CERN logo allegedly contains '666'",
-      "CERN location near Geneva related to 'bottomless pit' in Revelation",
-      "Quantum physics allows for parallel universes"
-    ],
-    "scientific_rebuttal": [
-      "Particle collisions at LHC occur at quantum scale, cannot affect macroscopic reality",
-      "Higher energy collisions occur naturally in atmosphere constantly",
-      "No mechanism by which particle physics could alter human memory",
-      "Correlation does not equal causation; internet connectivity better explains increased reporting"
-    ],
-    "psychological_explanation": "Provides appealing narrative explanation for unsettling memory inconsistencies. Appeals to quantum physics jargon for pseudoscientific legitimacy. Conspiracy thinking provides sense of special knowledge.",
-    "prevalence": "Popular in conspiracy theory circles, dismissed by scientific community"
+  "research": {
+    "researchers": [],
+    "organizations": [],
+    "ongoing_studies": "None documented"
   },
-
-  "psychological_explanations": {
-    "why_berenstein": {
-      "question": "Why do so many people remember 'Berenstein' instead of 'Berenstain'?",
-      "explanations": [
-        {
-          "mechanism": "Phonetic similarity",
-          "description": "Both pronunciations sound nearly identical in casual speech"
-        },
-        {
-          "mechanism": "Name schema",
-          "description": "'-stein' is extremely common ending (Einstein, Goldstein, Frankenstein) while '-stain' is rare and less familiar"
-        },
-        {
-          "mechanism": "Visual similarity",
-          "description": "Cursive/handwritten 'a' can look like 'e'; quick reading leads to assumptions"
-        },
-        {
-          "mechanism": "Orthographic expectation",
-          "description": "Brain autocorrects to more familiar spelling pattern"
-        },
-        {
-          "mechanism": "Childhood memory",
-          "description": "Memories from childhood are more prone to reconstruction errors"
-        }
-      ]
-    },
-    "internet_echo_chamber": {
-      "description": "How online communities amplify false memories",
-      "mechanisms": [
-        {
-          "step": "Initial misremembering",
-          "process": "Individual experiences false memory"
-        },
-        {
-          "step": "Online sharing",
-          "process": "Person posts about memory on social media/forum"
-        },
-        {
-          "step": "Social validation",
-          "process": "Others confirm they have same memory, creating social proof"
-        },
-        {
-          "step": "Confidence inflation",
-          "process": "Collective agreement increases certainty in false memory"
-        },
-        {
-          "step": "Viral spread",
-          "process": "More people exposed; suggestible individuals adopt false memory"
-        },
-        {
-          "step": "Resistance to correction",
-          "process": "Group investment in shared narrative resists factual correction"
-        }
-      ],
-      "result": "False memories become entrenched and spread exponentially through connected networks"
-    },
-    "high_confidence_paradox": {
-      "question": "Why are people so confident in false memories?",
-      "explanation": "Memory confidence is not correlated with accuracy. Vivid, detailed memories can be completely false. Emotional significance and repetition increase confidence regardless of accuracy. Social reinforcement from others with same false memory dramatically increases certainty.",
-      "research": "Elizabeth Loftus demonstrated people can be highly confident in completely fabricated memories. Brain imaging shows false memories activate same regions as true memories."
-    }
-  },
-
-  "skeptical_analysis": {
-    "critical_thinking_points": [
-      "No physical evidence of reality changes - only memory inconsistencies",
-      "Documented history, photos, videos all support current reality",
-      "Examples cluster around easily confused items (similar names, common misquotes)",
-      "No one remembers major historical differences (different president, etc.)",
-      "Psychological explanations are sufficient and well-evidenced",
-      "Parallel universe theory is unfalsifiable and unnecessary",
-      "Pattern of memory errors matches known cognitive biases"
-    ],
-    "confirmation_bias": "People seek out and remember examples that confirm the effect while ignoring the vast majority of correctly remembered information",
-    "false_memory_susceptibility": "Hearing others describe false memory can implant that memory in susceptible individuals, perpetuating the cycle"
-  },
-
-  "sources": [
-    {
-      "id": "loftus-palmer-1974",
-      "type": "academic_paper",
-      "title": "Reconstruction of Automobile Destruction: An Example of the Interaction Between Language and Memory",
-      "authors": ["Elizabeth F. Loftus", "John C. Palmer"],
-      "publication": "Journal of Verbal Learning and Verbal Behavior",
-      "date": "1974",
-      "volume": "13",
-      "pages": "585-589"
-    },
-    {
-      "id": "schacter-2001",
-      "type": "book",
-      "title": "The Seven Sins of Memory: How the Mind Forgets and Remembers",
-      "authors": ["Daniel L. Schacter"],
-      "publication": "Houghton Mifflin",
-      "date": "2001",
-      "isbn": "978-0618219193"
-    },
-    {
-      "id": "shaw-2016",
-      "type": "book",
-      "title": "The Memory Illusion: Remembering, Forgetting, and the Science of False Memory",
-      "authors": ["Julia Shaw"],
-      "publication": "Random House",
-      "date": "2016",
-      "isbn": "978-0812987829"
-    },
-    {
-      "id": "roediger-mcdermott-1995",
-      "type": "academic_paper",
-      "title": "Creating False Memories: Remembering Words Not Presented in Lists",
-      "authors": ["Henry L. Roediger III", "Kathleen B. McDermott"],
-      "publication": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
-      "date": "1995",
-      "volume": "21",
-      "pages": "803-814"
-    },
-    {
-      "id": "broome-website",
-      "type": "website",
-      "title": "The Mandela Effect",
-      "authors": ["Fiona Broome"],
-      "url": "http://mandelaeffect.com/",
-      "accessed": "2026-01-14"
-    }
-  ]
+  "sources": []
 }
