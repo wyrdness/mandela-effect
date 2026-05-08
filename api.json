@@ -1,8 +1,8 @@
 {
   "meta": {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "schema_version": "1.0.0",
-    "last_updated": "2026-02-13",
+    "last_updated": "2026-05-07",
     "repository": "https://github.com/wyrdness/mandela-effect",
     "maintainers": [
       {
@@ -16,72 +16,110 @@
       "content": "CC-BY-4.0"
     }
   },
+
   "phenomenon": {
     "id": "mandela-effect",
     "name": "Mandela Effect",
-    "aliases": [],
-    "category": "|_INDIVIDUAL_FALSE_MEMORIES_(STUDIED_SINCE_1970S)_|",
-    "subcategory": "False Memory",
+    "aliases": [
+      { "name": "Collective false memory", "language": "English" },
+      { "name": "Shared confabulation", "language": "English" }
+    ],
+    "category": "PSYCHIC_PHENOMENA",
+    "subcategory": "Collective false memory",
     "tags": [
-      "folklore",
-      "mythology"
+      "memory",
+      "false-memory",
+      "internet-culture",
+      "psychology",
+      "confabulation",
+      "parallel-universes",
+      "mandela"
     ],
     "status": "documented",
     "description": {
-      "summary": "The **Mandela Effect** is a phenomenon where large groups of people share identical false memories of events, facts, or details that differ from documented reality.",
-      "full": "The **Mandela Effect** is a phenomenon where large groups of people share identical false memories of events, facts, or details that differ from documented reality. Named after the widespread false memory of Nelson Mandela dying in a South African prison during the 1980s (when he actually died in 2013), the effect has become a viral internet phenomenon. These shared false memories are characterized by high confidence, specific details, and collective surprise when confronted with evidence of the correct version. Examples include remembering \\\"Berenstain Bears\\\" as \\\"Berenstein Bears,\\\" the Monopoly Man having a monocle (he doesn't), and Darth Vader saying \\\"Luke, I am your father\\\" (actual line: \\\"No, I am your father\\\"). The Mandela Effect sits at the intersection of psychology, internet culture, and collective consciousness. While mainstream psychology attributes it to well-documented false memory formation processes, alternative theories propose parallel universes, timeline shifts, or reality-altering events like CERN experiments."
+      "summary": "A phenomenon in which large numbers of people share a confidently held but factually incorrect memory. Named by Fiona Broome in 2009 after the widespread false memory of Nelson Mandela having died in prison in the 1980s — Mandela was in fact released in 1990 and died in 2013.",
+      "full": "The Mandela Effect is the popular name for a category of shared false memories — situations in which large groups of people remember the same incorrect detail of a public fact, brand, or media work. The term was coined in 2009 by paranormal researcher Fiona Broome, who at Dragon Con discovered that a number of other attendees shared her vivid false memory of Nelson Mandela having died in prison in the 1980s; Mandela was actually released in 1990, served as President of South Africa from 1994 to 1999, and died on 5 December 2013. Recurring examples include the Berenstain Bears (often misremembered as 'Berenstein'), the Monopoly Man (often falsely recalled as wearing a monocle), Darth Vader's line in The Empire Strikes Back (often misremembered as 'Luke, I am your father' rather than 'No, I am your father'), and a non-existent 1990s film called 'Shazaam' supposedly starring Sinbad as a genie. Mainstream cognitive psychology — drawing on the work of Elizabeth Loftus and others — interprets the phenomenon as a familiar effect of constructive memory, source-monitoring error, the misinformation effect, and social transmission of error, sharpened by the internet age. A small minority of commentators, beginning with Broome, propose paranormal explanations such as parallel universes or timeline shifts."
     },
     "etymology": {
-      "origin": "Unknown",
-      "meaning": "To be documented",
-      "first_use": "Unknown"
+      "origin": "Coined by paranormal researcher Fiona Broome at Dragon Con in 2009 (article published 2010) following discussion of widely shared false memories of Nelson Mandela dying in prison.",
+      "meaning": "A 'Mandela Effect' is a vivid, confidently held memory of a fact, event, or detail that turns out to differ from documented reality, particularly when the same false memory is shared by many people.",
+      "first_use": "2009 (oral, Dragon Con); written use widely from 2010 onward."
     }
   },
+
   "classification": {
     "taxonomy": {
-      "category": "|_INDIVIDUAL_FALSE_MEMORIES_(STUDIED_SINCE_1970S)_|",
-      "type": "False Memory",
-      "subtype": "Unknown",
-      "variant": "Unknown"
+      "category": "PSYCHIC_PHENOMENA",
+      "type": "Memory phenomenon",
+      "subtype": "Collective false memory",
+      "variant": "Internet-era"
     },
-    "related_phenomena": []
+    "related_phenomena": [
+      { "id": "false-memory", "name": "False memory", "relationship": "superset", "description": "Cognitive psychology concept of memories that diverge from the events they purport to represent" },
+      { "id": "confabulation", "name": "Confabulation", "relationship": "related", "description": "Production of fabricated, distorted, or misinterpreted memories without intent to deceive" },
+      { "id": "deja-vu", "name": "Déjà vu", "relationship": "related", "description": "Sensation that a current experience has been previously experienced" },
+      { "id": "mass-hysteria", "name": "Mass psychogenic illness / mass hysteria", "relationship": "related", "description": "Other phenomena of collectively shared subjective experience" }
+    ]
   },
+
   "characteristics": {
     "physical": {
-      "features": [],
-      "morphology": "See README.md for detailed physical description"
+      "features": [
+        { "feature": "Confidently held memory contradicted by record", "description": "A vivid memory of a specific detail of fact, brand, geography, or media that disagrees with documentary evidence", "frequency": "always" },
+        { "feature": "Shared across many people", "description": "Large numbers of unrelated people independently report the same incorrect memory", "frequency": "always" },
+        { "feature": "Surprise on encountering the correct version", "description": "Witnesses are typically surprised, sometimes unsettled, when shown the documented version", "frequency": "common" }
+      ],
+      "morphology": "A psychological / cultural phenomenon rather than an entity; manifests in the patterned distribution of mistaken memories across populations."
     },
     "abilities": [],
     "behavior": {
-      "activity_period": "unknown",
-      "disposition": "unknown",
-      "habitat_preference": []
+      "activity_period": "variable",
+      "disposition": "neutral",
+      "social_structure": "variable",
+      "patterns": [
+        "Clustered around well-known cultural artefacts (films, brands, public figures)",
+        "Strongly amplified by online communities, especially Reddit and YouTube",
+        "Particular spike in viral attention from 2015–2016 onward"
+      ]
     }
   },
+
   "distribution": {
     "range": {
-      "description": "Unknown",
-      "continents": [],
+      "description": "Reported globally wherever there is a shared culture and a strong online discussion community; most documentation is in English-language media.",
+      "continents": ["Worldwide"],
       "countries": [],
-      "regions": []
+      "regions": ["Internet-mediated cultural sphere"]
     },
     "hotspots": [],
     "temporal": {
       "first_recorded": {
-        "date": "Unknown",
+        "date": "2009",
         "circa": true,
-        "source": "Traditional folklore"
-      }
+        "source": "Fiona Broome's coinage of the term at Dragon Con"
+      },
+      "peak_activity_periods": [
+        { "period": "2015–2017", "description": "Major surge in mainstream awareness following viral Reddit threads, YouTube discussion, and association with conspiracy theories about CERN's Large Hadron Collider." }
+      ]
     }
   },
+
   "history": {
     "origins": {
-      "cultural_roots": "Unknown",
-      "earliest_accounts": "See README.md for historical details",
-      "folklore_connections": "Unknown"
+      "cultural_roots": "Western popular psychology, internet culture, and the long tradition of paranormal explanations for memory anomalies.",
+      "earliest_accounts": "Cognitive psychology has documented false-memory effects since at least the 1970s (Elizabeth Loftus's eyewitness-memory research); the specific 'Mandela Effect' framing dates from 2009.",
+      "folklore_connections": "Connected to the broader internet folklore of glitches, simulation theory, and parallel universes."
     },
-    "timeline": []
+    "timeline": [
+      { "date": "1974-01-01", "event": "Elizabeth Loftus and John Palmer publish 'Reconstruction of Automobile Destruction', a foundational study of misinformation effects on memory", "significance": "Establishes scientific framework later used to explain Mandela Effect cases", "source": "Loftus & Palmer (1974), J. Verbal Learning and Verbal Behavior" },
+      { "date": "2009-01-01", "event": "Fiona Broome coins 'Mandela Effect' at Dragon Con and shortly afterward online", "significance": "Names the phenomenon", "source": "Broome's website (mandelaeffect.com)" },
+      { "date": "2013-12-05", "event": "Death of Nelson Mandela at age 95, refocusing attention on the false 1980s prison-death memory", "significance": "Renews discussion of the original namesake case", "source": "International press" },
+      { "date": "2015-01-01", "event": "Viral Reddit and Tumblr discussion of the 'Berenstain Bears' / 'Berenstein Bears' spelling popularises the term", "significance": "Brings the Mandela Effect into mainstream internet culture", "source": "Online community discussion" },
+      { "date": "2016-01-01", "event": "Mainstream press coverage of Mandela Effect cases, often associated with parallel-universe and CERN-related conspiracy theories", "significance": "Cements the term in popular use", "source": "Press coverage" }
+    ],
+    "modern_era": "The Mandela Effect is now a stock concept of internet folklore, regularly invoked in discussions of memory, simulation theory, and parallel realities; in academic psychology it is increasingly used as a teaching example for false-memory research."
   },
+
   "sightings": {
     "statistics": {
       "total_documented": 0,
@@ -89,38 +127,166 @@
       "disputed": 0,
       "debunked": 0
     },
-    "notable": [],
+    "notable": [
+      {
+        "id": "mandela-effect-case-mandela-prison-death",
+        "name": "Mandela's 'death in prison' (namesake case)",
+        "date": { "value": "2009-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Public conversations at Dragon Con and online thereafter",
+          "country": "United States"
+        },
+        "witnesses": { "count": 0, "types": ["Self-reporting fans and attendees"], "credibility_factors": ["Wide independent reporting", "Mandela's actual life clearly documented"] },
+        "description": "Fiona Broome and others reported confidently remembering that Nelson Mandela had died in prison in the 1980s, including memories of news coverage and his widow's funeral speech. Mandela was in fact released in 1990, served as President of South Africa from 1994 to 1999, and died on 5 December 2013. Broome's compilation of similarly mistaken accounts gave the phenomenon its name.",
+        "evidence": ["Online compilation by Broome", "Subsequent press and academic discussion"],
+        "credibility": { "rating": "unverified", "factors": ["Subjective reports only", "Documented public record contradicts the memory"], "notes": "The defining example of the Mandela Effect." },
+        "sources": ["Broome, F., mandelaeffect.com"],
+        "featured": true
+      },
+      {
+        "id": "mandela-effect-case-berenstain-bears",
+        "name": "'Berenstain' vs 'Berenstein' Bears",
+        "date": { "value": "2015-01-01", "precision": "approximate" },
+        "location": {
+          "description": "Online English-language communities (especially Reddit, Tumblr)",
+          "country": "United States"
+        },
+        "witnesses": { "count": 0, "types": ["Online users"], "credibility_factors": ["Wide independent reporting"] },
+        "description": "Many adults remember the children's book series The Berenstain Bears as 'Berenstein Bears'. Documentary evidence (book covers, copyright records, family genealogy) confirms the spelling has always been 'Berenstain'. The case became a viral focal point of Mandela Effect discussion in 2015.",
+        "evidence": ["Original book covers", "Berenstain family records"],
+        "credibility": { "rating": "unverified", "factors": ["Subjective shared memory", "Documentary record clear"] },
+        "sources": ["Online discussion archives (2015)", "Press coverage of the Mandela Effect"],
+        "featured": true
+      }
+    ],
     "database_path": "./sightings/"
   },
+
   "evidence": {
     "physical": [],
     "photographic": [],
     "video": [],
     "audio": [],
-    "trace": []
+    "trace": [],
+    "documentary": []
   },
+
   "theories": {
-    "paranormal": [],
-    "scientific": [],
-    "skeptical": []
+    "paranormal": [
+      {
+        "name": "Parallel universes / timeline shifts",
+        "description": "Mandela Effect cases are evidence that parts of the population have shifted between parallel realities or that timelines have been altered, leaving memory residues from a different version of events.",
+        "proponents": ["Fiona Broome"],
+        "evidence_cited": ["Vividness and confidence of the memories", "Convergence of large numbers of independent reporters"]
+      },
+      {
+        "name": "CERN / Large Hadron Collider speculation",
+        "description": "Internet conspiracy claim that experiments at CERN have altered the structure of reality, producing the Mandela Effect.",
+        "proponents": ["Various online communities (post-2015)"],
+        "evidence_cited": ["Temporal correlation between LHC experiments and increased Mandela Effect discussion online"]
+      }
+    ],
+    "scientific": [
+      {
+        "name": "Constructive memory and source-monitoring error",
+        "description": "Memory is reconstructive rather than recordlike; people fill in plausible details (e.g. a monocle on the well-dressed Monopoly Man) and misattribute the source of details encountered later. Repeated social transmission of these errors produces shared false memories.",
+        "proponents": ["Elizabeth Loftus", "Daniel Schacter", "Henry L. Roediger"],
+        "evidence_cited": ["Loftus's eyewitness-memory research (1970s onward)", "Roediger and McDermott (1995) DRM false-recognition paradigm", "Source-monitoring framework of Marcia Johnson and colleagues"]
+      },
+      {
+        "name": "Misinformation effect and social contagion",
+        "description": "Exposure to misleading post-event information — including other people's confidently asserted memories on social media — shifts memory in the direction of the misinformation, producing the appearance of independent shared error.",
+        "proponents": ["Elizabeth Loftus"],
+        "evidence_cited": ["Loftus & Palmer (1974)", "Subsequent decades of misinformation-effect research"]
+      },
+      {
+        "name": "Fuzzy-trace theory",
+        "description": "Memories are stored both as 'verbatim' and 'gist' traces; gist traces are more durable but more vulnerable to plausible distortion, accounting for confident but incorrect memory of details.",
+        "proponents": ["Charles Brainerd", "Valerie Reyna"],
+        "evidence_cited": ["Brainerd & Reyna's fuzzy-trace research from the 1990s onward"]
+      }
+    ],
+    "skeptical": [
+      {
+        "name": "Schema-driven inference",
+        "description": "Many canonical Mandela Effect items (Monopoly Man's monocle, Pikachu's tail tip) are predictable schema-driven inferences from familiar imagery; these are best understood as ordinary memory errors, not paranormal evidence.",
+        "proponents": ["Cognitive psychologists"],
+        "evidence_cited": ["Schema and gist-based memory research"]
+      }
+    ]
   },
+
   "cultural": {
     "folklore": {
-      "traditions": [],
-      "stories": [],
-      "beliefs": "See README.md for cultural context"
+      "traditions": [
+        "Internet folklore and creepypasta tradition",
+        "Popular discourse on simulation theory and parallel universes"
+      ],
+      "stories": [
+        "Sinbad's non-existent 'Shazaam' film",
+        "The Monopoly Man's missing monocle",
+        "'Luke, I am your father' (actual: 'No, I am your father')"
+      ],
+      "beliefs": "In paranormal-leaning communities, Mandela Effect cases are often treated as evidence of reality-shifts; in mainstream culture they are usually treated as curiosities of memory."
     },
     "popular_culture": {
-      "literature": [],
-      "film_tv": [],
+      "literature": [
+        "Fiona Broome, The Mandela Effect: Major Memories, Casual Conjectures, And Speculative Suppositions (2017)"
+      ],
+      "film_tv": [
+        "The Mandela Effect (2019 film)",
+        "Numerous YouTube documentaries and explainer videos"
+      ],
       "games": [],
-      "other": []
+      "music": [],
+      "other": [
+        "Recurrent topic on Reddit (r/MandelaEffect)",
+        "Frequently cited in popular psychology articles and TED talks"
+      ]
     }
   },
+
   "research": {
-    "researchers": [],
+    "researchers": [
+      { "name": "Elizabeth Loftus", "affiliation": "University of California, Irvine (cognitive psychology / law)", "contribution": "Foundational research on false memory and the misinformation effect", "period": "1970s–present" },
+      { "name": "Henry L. Roediger III", "affiliation": "Washington University in St. Louis (psychology)", "contribution": "Co-developer of the DRM paradigm for inducing false memories in laboratory settings", "period": "1990s–present" },
+      { "name": "Fiona Broome", "affiliation": "Independent (paranormal research)", "contribution": "Coiner of the term 'Mandela Effect' and curator of public Mandela Effect reports", "period": "2009–present" }
+    ],
     "organizations": [],
-    "ongoing_studies": "None documented"
+    "ongoing_studies": "The Mandela Effect is an active topic in cognitive psychology research on collective memory, misinformation, and source monitoring."
   },
-  "sources": []
+
+  "sources": [
+    {
+      "id": "wikipedia-mandela-effect",
+      "type": "website",
+      "title": "Mandela effect",
+      "publication": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Mandela_effect",
+      "accessed": "2026-05-07"
+    },
+    {
+      "id": "broome-2017",
+      "type": "book",
+      "title": "The Mandela Effect: Major Memories, Casual Conjectures, And Speculative Suppositions",
+      "authors": ["Fiona Broome"],
+      "date": "2017"
+    },
+    {
+      "id": "loftus-palmer-1974",
+      "type": "paper",
+      "title": "Reconstruction of automobile destruction: An example of the interaction between language and memory",
+      "authors": ["Elizabeth F. Loftus", "John C. Palmer"],
+      "publication": "Journal of Verbal Learning and Verbal Behavior",
+      "date": "1974"
+    },
+    {
+      "id": "roediger-mcdermott-1995",
+      "type": "paper",
+      "title": "Creating false memories: Remembering words not presented in lists",
+      "authors": ["Henry L. Roediger III", "Kathleen B. McDermott"],
+      "publication": "Journal of Experimental Psychology: Learning, Memory, and Cognition",
+      "date": "1995"
+    }
+  ]
 }
